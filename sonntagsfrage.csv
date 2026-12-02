@@ -13275,6 +13275,7 @@ Befragte,Zeitraum,Partei,Ergebnis,Tag,Monat,Jahr,Art,Region,Institut,Datum
 ,,Sonstige,6.0,17,4,1998,Umfrage,Deutschland,Kantar (Emnid),1998-04-17
 ,,Sonstige,7.0,10,4,1998,Umfrage,Deutschland,Kantar (Emnid),1998-04-10
 ,,Sonstige,7.0,3,4,1998,Umfrage,Deutschland,Kantar (Emnid),1998-04-03
+2502.0,24.11.–30.11.,CDU/CSU,21.0,1,12,2026,Umfrage,Deutschland,Forsa,2026-12-01
 2500.0,17.11.–23.11.,CDU/CSU,21.0,24,11,2026,Umfrage,Deutschland,Forsa,2026-11-24
 2501.0,10.11.–16.11.,CDU/CSU,21.0,17,11,2026,Umfrage,Deutschland,Forsa,2026-11-17
 2501.0,03.11.–09.11.,CDU/CSU,20.0,10,11,2026,Umfrage,Deutschland,Forsa,2026-11-10
@@ -13959,6 +13960,7 @@ Befragte,Zeitraum,Partei,Ergebnis,Tag,Monat,Jahr,Art,Region,Institut,Datum
 2000.0,30.09.–04.10.,CDU/CSU,45.0,9,10,2013,Umfrage,Deutschland,Forsa,2013-10-09
 2499.0,23.09.–27.09.,CDU/CSU,42.0,1,10,2013,Umfrage,Deutschland,Forsa,2013-10-01
 ,,CDU/CSU,41.5,22,9,2013,Wahl,Deutschland,Forsa,2013-09-22
+2502.0,24.11.–30.11.,SPD,13.0,1,12,2026,Umfrage,Deutschland,Forsa,2026-12-01
 2500.0,17.11.–23.11.,SPD,13.0,24,11,2026,Umfrage,Deutschland,Forsa,2026-11-24
 2501.0,10.11.–16.11.,SPD,13.0,17,11,2026,Umfrage,Deutschland,Forsa,2026-11-17
 2501.0,03.11.–09.11.,SPD,13.0,10,11,2026,Umfrage,Deutschland,Forsa,2026-11-10
@@ -14643,6 +14645,7 @@ Befragte,Zeitraum,Partei,Ergebnis,Tag,Monat,Jahr,Art,Region,Institut,Datum
 2000.0,30.09.–04.10.,SPD,24.0,9,10,2013,Umfrage,Deutschland,Forsa,2013-10-09
 2499.0,23.09.–27.09.,SPD,25.0,1,10,2013,Umfrage,Deutschland,Forsa,2013-10-01
 ,,SPD,25.7,22,9,2013,Wahl,Deutschland,Forsa,2013-09-22
+2502.0,24.11.–30.11.,GRÜNE,16.0,1,12,2026,Umfrage,Deutschland,Forsa,2026-12-01
 2500.0,17.11.–23.11.,GRÜNE,16.0,24,11,2026,Umfrage,Deutschland,Forsa,2026-11-24
 2501.0,10.11.–16.11.,GRÜNE,16.0,17,11,2026,Umfrage,Deutschland,Forsa,2026-11-17
 2501.0,03.11.–09.11.,GRÜNE,16.0,10,11,2026,Umfrage,Deutschland,Forsa,2026-11-10
@@ -15327,6 +15330,7 @@ Befragte,Zeitraum,Partei,Ergebnis,Tag,Monat,Jahr,Art,Region,Institut,Datum
 2000.0,30.09.–04.10.,GRÜNE,8.0,9,10,2013,Umfrage,Deutschland,Forsa,2013-10-09
 2499.0,23.09.–27.09.,GRÜNE,8.0,1,10,2013,Umfrage,Deutschland,Forsa,2013-10-01
 ,,GRÜNE,8.4,22,9,2013,Wahl,Deutschland,Forsa,2013-09-22
+2502.0,24.11.–30.11.,FDP,4.0,1,12,2026,Umfrage,Deutschland,Forsa,2026-12-01
 2500.0,17.11.–23.11.,FDP,4.0,24,11,2026,Umfrage,Deutschland,Forsa,2026-11-24
 2501.0,10.11.–16.11.,FDP,4.0,17,11,2026,Umfrage,Deutschland,Forsa,2026-11-17
 2501.0,03.11.–09.11.,FDP,4.0,10,11,2026,Umfrage,Deutschland,Forsa,2026-11-10
@@ -16011,6 +16015,7 @@ Befragte,Zeitraum,Partei,Ergebnis,Tag,Monat,Jahr,Art,Region,Institut,Datum
 2000.0,30.09.–04.10.,FDP,3.0,9,10,2013,Umfrage,Deutschland,Forsa,2013-10-09
 2499.0,23.09.–27.09.,FDP,4.0,1,10,2013,Umfrage,Deutschland,Forsa,2013-10-01
 ,,FDP,4.8,22,9,2013,Wahl,Deutschland,Forsa,2013-09-22
+2502.0,24.11.–30.11.,LINKE,11.0,1,12,2026,Umfrage,Deutschland,Forsa,2026-12-01
 2500.0,17.11.–23.11.,LINKE,11.0,24,11,2026,Umfrage,Deutschland,Forsa,2026-11-24
 2501.0,10.11.–16.11.,LINKE,11.0,17,11,2026,Umfrage,Deutschland,Forsa,2026-11-17
 2501.0,03.11.–09.11.,LINKE,11.0,10,11,2026,Umfrage,Deutschland,Forsa,2026-11-10
@@ -16695,6 +16700,7 @@ Befragte,Zeitraum,Partei,Ergebnis,Tag,Monat,Jahr,Art,Region,Institut,Datum
 2000.0,30.09.–04.10.,LINKE,8.0,9,10,2013,Umfrage,Deutschland,Forsa,2013-10-09
 2499.0,23.09.–27.09.,LINKE,9.0,1,10,2013,Umfrage,Deutschland,Forsa,2013-10-01
 ,,LINKE,8.6,22,9,2013,Wahl,Deutschland,Forsa,2013-09-22
+2502.0,24.11.–30.11.,AfD,26.0,1,12,2026,Umfrage,Deutschland,Forsa,2026-12-01
 2500.0,17.11.–23.11.,AfD,26.0,24,11,2026,Umfrage,Deutschland,Forsa,2026-11-24
 2501.0,10.11.–16.11.,AfD,26.0,17,11,2026,Umfrage,Deutschland,Forsa,2026-11-17
 2501.0,03.11.–09.11.,AfD,27.0,10,11,2026,Umfrage,Deutschland,Forsa,2026-11-10
@@ -17379,6 +17385,7 @@ Befragte,Zeitraum,Partei,Ergebnis,Tag,Monat,Jahr,Art,Region,Institut,Datum
 2000.0,30.09.–04.10.,AfD,6.0,9,10,2013,Umfrage,Deutschland,Forsa,2013-10-09
 2499.0,23.09.–27.09.,AfD,5.0,1,10,2013,Umfrage,Deutschland,Forsa,2013-10-01
 ,,AfD,4.7,22,9,2013,Wahl,Deutschland,Forsa,2013-09-22
+2502.0,24.11.–30.11.,FW,0.0,1,12,2026,Umfrage,Deutschland,Forsa,2026-12-01
 2500.0,17.11.–23.11.,FW,0.0,24,11,2026,Umfrage,Deutschland,Forsa,2026-11-24
 2501.0,10.11.–16.11.,FW,0.0,17,11,2026,Umfrage,Deutschland,Forsa,2026-11-17
 2501.0,03.11.–09.11.,FW,0.0,10,11,2026,Umfrage,Deutschland,Forsa,2026-11-10
@@ -18063,6 +18070,7 @@ Befragte,Zeitraum,Partei,Ergebnis,Tag,Monat,Jahr,Art,Region,Institut,Datum
 2000.0,30.09.–04.10.,FW,0.0,9,10,2013,Umfrage,Deutschland,Forsa,2013-10-09
 2499.0,23.09.–27.09.,FW,0.0,1,10,2013,Umfrage,Deutschland,Forsa,2013-10-01
 ,,FW,1.0,22,9,2013,Wahl,Deutschland,Forsa,2013-09-22
+2502.0,24.11.–30.11.,BSW,0.0,1,12,2026,Umfrage,Deutschland,Forsa,2026-12-01
 2500.0,17.11.–23.11.,BSW,0.0,24,11,2026,Umfrage,Deutschland,Forsa,2026-11-24
 2501.0,10.11.–16.11.,BSW,0.0,17,11,2026,Umfrage,Deutschland,Forsa,2026-11-17
 2501.0,03.11.–09.11.,BSW,0.0,10,11,2026,Umfrage,Deutschland,Forsa,2026-11-10
@@ -18747,6 +18755,7 @@ Befragte,Zeitraum,Partei,Ergebnis,Tag,Monat,Jahr,Art,Region,Institut,Datum
 2000.0,30.09.–04.10.,BSW,0.0,9,10,2013,Umfrage,Deutschland,Forsa,2013-10-09
 2499.0,23.09.–27.09.,BSW,0.0,1,10,2013,Umfrage,Deutschland,Forsa,2013-10-01
 ,,BSW,0.0,22,9,2013,Wahl,Deutschland,Forsa,2013-09-22
+2502.0,24.11.–30.11.,Sonstige,9.0,1,12,2026,Umfrage,Deutschland,Forsa,2026-12-01
 2500.0,17.11.–23.11.,Sonstige,9.0,24,11,2026,Umfrage,Deutschland,Forsa,2026-11-24
 2501.0,10.11.–16.11.,Sonstige,9.0,17,11,2026,Umfrage,Deutschland,Forsa,2026-11-17
 2501.0,03.11.–09.11.,Sonstige,9.0,10,11,2026,Umfrage,Deutschland,Forsa,2026-11-10
@@ -19431,6 +19440,7 @@ Befragte,Zeitraum,Partei,Ergebnis,Tag,Monat,Jahr,Art,Region,Institut,Datum
 2000.0,30.09.–04.10.,Sonstige,6.0,9,10,2013,Umfrage,Deutschland,Forsa,2013-10-09
 2499.0,23.09.–27.09.,Sonstige,7.0,1,10,2013,Umfrage,Deutschland,Forsa,2013-10-01
 ,,Sonstige,5.300000000000001,22,9,2013,Wahl,Deutschland,Forsa,2013-09-22
+2502.0,24.11.–30.11.,Nichtwähler/ Unentschl.,26.0,1,12,2026,Umfrage,Deutschland,Forsa,2026-12-01
 2500.0,17.11.–23.11.,Nichtwähler/ Unentschl.,25.0,24,11,2026,Umfrage,Deutschland,Forsa,2026-11-24
 2501.0,10.11.–16.11.,Nichtwähler/ Unentschl.,25.0,17,11,2026,Umfrage,Deutschland,Forsa,2026-11-17
 2501.0,03.11.–09.11.,Nichtwähler/ Unentschl.,27.0,10,11,2026,Umfrage,Deutschland,Forsa,2026-11-10
@@ -38882,6 +38892,7 @@ Befragte,Zeitraum,Partei,Ergebnis,Tag,Monat,Jahr,Art,Region,Institut,Datum
 ,,Sonstige,2.0,18,4,1998,Umfrage,Deutschland,Infratest dimap,1998-04-18
 ,,Sonstige,3.0,11,4,1998,Umfrage,Deutschland,Infratest dimap,1998-04-11
 ,,Sonstige,3.0,4,4,1998,Umfrage,Deutschland,Infratest dimap,1998-04-04
+2008.0,27.11.–30.11.,CDU/CSU,19.5,1,12,2026,Umfrage,Deutschland,INSA / YouGov,2026-12-01
 1205.0,23.11.–27.11.,CDU/CSU,20.0,29,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-29
 2002.0,20.11.–23.11.,CDU/CSU,19.5,24,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-24
 1201.0,16.11.–20.11.,CDU/CSU,19.0,21,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-21
@@ -39064,6 +39075,7 @@ Befragte,Zeitraum,Partei,Ergebnis,Tag,Monat,Jahr,Art,Region,Institut,Datum
 2002.0,28.02.–03.03.,CDU/CSU,29.5,4,3,2025,Umfrage,Deutschland,INSA / YouGov,2025-03-04
 1001.0,24.02.–28.02.,CDU/CSU,30.0,2,3,2025,Umfrage,Deutschland,INSA / YouGov,2025-03-02
 ,,CDU/CSU,28.5,23,2,2025,Wahl,Deutschland,INSA / YouGov,2025-02-23
+2008.0,27.11.–30.11.,SPD,14.5,1,12,2026,Umfrage,Deutschland,INSA / YouGov,2026-12-01
 1205.0,23.11.–27.11.,SPD,15.0,29,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-29
 2002.0,20.11.–23.11.,SPD,14.0,24,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-24
 1201.0,16.11.–20.11.,SPD,14.0,21,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-21
@@ -39246,6 +39258,7 @@ Befragte,Zeitraum,Partei,Ergebnis,Tag,Monat,Jahr,Art,Region,Institut,Datum
 2002.0,28.02.–03.03.,SPD,15.5,4,3,2025,Umfrage,Deutschland,INSA / YouGov,2025-03-04
 1001.0,24.02.–28.02.,SPD,15.0,2,3,2025,Umfrage,Deutschland,INSA / YouGov,2025-03-02
 ,,SPD,16.4,23,2,2025,Wahl,Deutschland,INSA / YouGov,2025-02-23
+2008.0,27.11.–30.11.,GRÜNE,14.5,1,12,2026,Umfrage,Deutschland,INSA / YouGov,2026-12-01
 1205.0,23.11.–27.11.,GRÜNE,14.0,29,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-29
 2002.0,20.11.–23.11.,GRÜNE,14.5,24,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-24
 1201.0,16.11.–20.11.,GRÜNE,14.0,21,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-21
@@ -39428,6 +39441,7 @@ Befragte,Zeitraum,Partei,Ergebnis,Tag,Monat,Jahr,Art,Region,Institut,Datum
 2002.0,28.02.–03.03.,GRÜNE,11.0,4,3,2025,Umfrage,Deutschland,INSA / YouGov,2025-03-04
 1001.0,24.02.–28.02.,GRÜNE,11.0,2,3,2025,Umfrage,Deutschland,INSA / YouGov,2025-03-02
 ,,GRÜNE,11.6,23,2,2025,Wahl,Deutschland,INSA / YouGov,2025-02-23
+2008.0,27.11.–30.11.,FDP,4.5,1,12,2026,Umfrage,Deutschland,INSA / YouGov,2026-12-01
 1205.0,23.11.–27.11.,FDP,4.0,29,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-29
 2002.0,20.11.–23.11.,FDP,5.0,24,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-24
 1201.0,16.11.–20.11.,FDP,5.0,21,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-21
@@ -39610,6 +39624,7 @@ Befragte,Zeitraum,Partei,Ergebnis,Tag,Monat,Jahr,Art,Region,Institut,Datum
 2002.0,28.02.–03.03.,FDP,3.5,4,3,2025,Umfrage,Deutschland,INSA / YouGov,2025-03-04
 1001.0,24.02.–28.02.,FDP,4.0,2,3,2025,Umfrage,Deutschland,INSA / YouGov,2025-03-02
 ,,FDP,4.3,23,2,2025,Wahl,Deutschland,INSA / YouGov,2025-02-23
+2008.0,27.11.–30.11.,LINKE,9.5,1,12,2026,Umfrage,Deutschland,INSA / YouGov,2026-12-01
 1205.0,23.11.–27.11.,LINKE,10.0,29,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-29
 2002.0,20.11.–23.11.,LINKE,9.0,24,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-24
 1201.0,16.11.–20.11.,LINKE,10.0,21,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-21
@@ -39792,6 +39807,7 @@ Befragte,Zeitraum,Partei,Ergebnis,Tag,Monat,Jahr,Art,Region,Institut,Datum
 2002.0,28.02.–03.03.,LINKE,9.5,4,3,2025,Umfrage,Deutschland,INSA / YouGov,2025-03-04
 1001.0,24.02.–28.02.,LINKE,9.0,2,3,2025,Umfrage,Deutschland,INSA / YouGov,2025-03-02
 ,,LINKE,8.8,23,2,2025,Wahl,Deutschland,INSA / YouGov,2025-02-23
+2008.0,27.11.–30.11.,AfD,28.0,1,12,2026,Umfrage,Deutschland,INSA / YouGov,2026-12-01
 1205.0,23.11.–27.11.,AfD,28.0,29,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-29
 2002.0,20.11.–23.11.,AfD,28.0,24,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-24
 1201.0,16.11.–20.11.,AfD,28.0,21,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-21
@@ -39974,6 +39990,7 @@ Befragte,Zeitraum,Partei,Ergebnis,Tag,Monat,Jahr,Art,Region,Institut,Datum
 2002.0,28.02.–03.03.,AfD,22.0,4,3,2025,Umfrage,Deutschland,INSA / YouGov,2025-03-04
 1001.0,24.02.–28.02.,AfD,22.0,2,3,2025,Umfrage,Deutschland,INSA / YouGov,2025-03-02
 ,,AfD,20.8,23,2,2025,Wahl,Deutschland,INSA / YouGov,2025-02-23
+2008.0,27.11.–30.11.,BSW,3.0,1,12,2026,Umfrage,Deutschland,INSA / YouGov,2026-12-01
 1205.0,23.11.–27.11.,BSW,3.0,29,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-29
 2002.0,20.11.–23.11.,BSW,4.0,24,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-24
 1201.0,16.11.–20.11.,BSW,3.0,21,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-21
@@ -40156,6 +40173,7 @@ Befragte,Zeitraum,Partei,Ergebnis,Tag,Monat,Jahr,Art,Region,Institut,Datum
 2002.0,28.02.–03.03.,BSW,5.0,4,3,2025,Umfrage,Deutschland,INSA / YouGov,2025-03-04
 1001.0,24.02.–28.02.,BSW,5.0,2,3,2025,Umfrage,Deutschland,INSA / YouGov,2025-03-02
 ,,BSW,4.9,23,2,2025,Wahl,Deutschland,INSA / YouGov,2025-02-23
+2008.0,27.11.–30.11.,Sonstige,6.5,1,12,2026,Umfrage,Deutschland,INSA / YouGov,2026-12-01
 1205.0,23.11.–27.11.,Sonstige,6.0,29,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-29
 2002.0,20.11.–23.11.,Sonstige,6.0,24,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-24
 1201.0,16.11.–20.11.,Sonstige,7.0,21,11,2026,Umfrage,Deutschland,INSA / YouGov,2026-11-21
